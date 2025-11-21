@@ -1,0 +1,247 @@
+[19-Nov-2025 17:40:45 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php:99
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php(99): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php on line 99
+[19-Nov-2025 17:41:33 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php:99
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php(99): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/vehicle_form.php on line 99
+[19-Nov-2025 19:33:35 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.v.deleted_at' in 'where clause' in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php:213
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/reports.php(213): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php on line 213
+[19-Nov-2025 19:33:38 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.v.deleted_at' in 'where clause' in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php:213
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/reports.php(213): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php on line 213
+[19-Nov-2025 19:34:07 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.v.deleted_at' in 'where clause' in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php:213
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/reports.php(213): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php on line 213
+[19-Nov-2025 19:35:45 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.v.deleted_at' in 'where clause' in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php:213
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/reports.php(213): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/reports.php on line 213
+[19-Nov-2025 20:34:30 America/Fortaleza] PHP Warning:  Undefined array key "company_nif" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 142
+[19-Nov-2025 20:34:30 America/Fortaleza] PHP Warning:  Undefined array key "company_phone" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 148
+[19-Nov-2025 20:34:30 America/Fortaleza] PHP Warning:  Undefined array key "company_email" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 154
+[19-Nov-2025 20:34:30 America/Fortaleza] PHP Warning:  Undefined array key "company_address" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 160
+[19-Nov-2025 20:34:30 America/Fortaleza] PHP Warning:  Undefined array key "company_city" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 166
+[19-Nov-2025 20:34:52 America/Fortaleza] PHP Warning:  Undefined array key "company_nif" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 142
+[19-Nov-2025 20:34:52 America/Fortaleza] PHP Warning:  Undefined array key "company_phone" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 148
+[19-Nov-2025 20:34:52 America/Fortaleza] PHP Warning:  Undefined array key "company_email" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 154
+[19-Nov-2025 20:34:52 America/Fortaleza] PHP Warning:  Undefined array key "company_address" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 160
+[19-Nov-2025 20:34:52 America/Fortaleza] PHP Warning:  Undefined array key "company_city" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 166
+[19-Nov-2025 20:38:23 America/Fortaleza] PHP Warning:  Undefined array key "company_nif" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 142
+[19-Nov-2025 20:38:23 America/Fortaleza] PHP Warning:  Undefined array key "company_phone" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 148
+[19-Nov-2025 20:38:23 America/Fortaleza] PHP Warning:  Undefined array key "company_email" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 154
+[19-Nov-2025 20:38:23 America/Fortaleza] PHP Warning:  Undefined array key "company_address" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 160
+[19-Nov-2025 20:38:23 America/Fortaleza] PHP Warning:  Undefined array key "company_city" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 166
+[19-Nov-2025 20:38:26 America/Fortaleza] PHP Warning:  Undefined array key "company_nif" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 142
+[19-Nov-2025 20:38:26 America/Fortaleza] PHP Warning:  Undefined array key "company_phone" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 148
+[19-Nov-2025 20:38:26 America/Fortaleza] PHP Warning:  Undefined array key "company_email" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 154
+[19-Nov-2025 20:38:26 America/Fortaleza] PHP Warning:  Undefined array key "company_address" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 160
+[19-Nov-2025 20:38:26 America/Fortaleza] PHP Warning:  Undefined array key "company_city" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 166
+[19-Nov-2025 20:38:44 America/Fortaleza] PHP Warning:  Undefined array key "company_nif" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 142
+[19-Nov-2025 20:38:44 America/Fortaleza] PHP Warning:  Undefined array key "company_phone" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 148
+[19-Nov-2025 20:38:44 America/Fortaleza] PHP Warning:  Undefined array key "company_email" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 154
+[19-Nov-2025 20:38:44 America/Fortaleza] PHP Warning:  Undefined array key "company_address" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 160
+[19-Nov-2025 20:38:44 America/Fortaleza] PHP Warning:  Undefined array key "company_city" in /home1/jeanro27/crm.jeanrochaexpert.com/company.php on line 166
+[19-Nov-2025 21:15:49 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_ef8914b3814d62b435ec05db7c48c6b7, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:15:49 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:15:57 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_12940eb2b63b97079e5c37b15a145682, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:15:57 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:16:10 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_12940eb2b63b97079e5c37b15a145682, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:16:10 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:16:32 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_12940eb2b63b97079e5c37b15a145682, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:16:32 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:17:27 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_12940eb2b63b97079e5c37b15a145682, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:17:27 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:26 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:26 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:33 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:33 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:33 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:33 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:41 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:41 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:41 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:41 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:54 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:19:54 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:20:07 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_718c7ec99ef0260b15e7cd1acb9f0c9b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:20:07 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:21:44 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2b02dc4409988fbfd12ff15e4f8cb19e, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:21:44 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:21:52 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2b02dc4409988fbfd12ff15e4f8cb19e, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:21:52 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:27:41 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_69028372e03758ecbeb40b77c1390c1b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:27:41 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:28:38 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_69028372e03758ecbeb40b77c1390c1b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:28:38 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:28:38 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_69028372e03758ecbeb40b77c1390c1b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:28:38 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:29:28 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_69028372e03758ecbeb40b77c1390c1b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:29:28 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:29:29 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_69028372e03758ecbeb40b77c1390c1b, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:29:29 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:35:34 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:35:34 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:13 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:13 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:13 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 3
+[19-Nov-2025 21:36:13 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 3
+[19-Nov-2025 21:36:14 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:14 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:57 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:57 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:57 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 3
+[19-Nov-2025 21:36:57 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 3
+[19-Nov-2025 21:36:58 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_b37bbee3ba6e9a546a1060c4b5e20f88, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 21:36:58 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 23:08:55 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_a0e590160a63af672ae6f53441c078c9, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 23:08:55 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 23:08:57 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_975d2b590e79de660b849c94cb0e3144, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[19-Nov-2025 23:08:57 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[20-Nov-2025 05:25:50 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_7a7d95fbed2e86d673d079444d55acd8, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[20-Nov-2025 05:25:50 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[20-Nov-2025 07:47:46 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:47:46 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:47:52 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:47:52 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:03 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:03 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:04 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:04 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:05 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:05 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:05 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:05 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:06 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:06 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:07 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:07 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:08 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_e145f43492081536af6caf74759d6543, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:08 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:14 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:14 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:18 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:18 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:21 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:21 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:23 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:23 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:25 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:48:25 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:50:37 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_ca34f4a05b12524c7cd4e6616e6f22d6, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[20-Nov-2025 07:50:37 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 3
+[20-Nov-2025 07:53:54 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:53:54 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:53:55 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:53:55 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:53:59 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:53:59 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:02 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:02 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:04 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:04 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:26 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:26 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:28 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:28 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:29 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:29 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:30 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:30 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:30 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:30 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:31 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_2e41a28dc3ef35a86f27fe6169affd55, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 07:54:31 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:22 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:22 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:24 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:24 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:26 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_c425eaf1b6881daff83765493699a18c, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:26 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:33 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:33 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:35 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:35 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:38 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:38 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:39 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:39 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:39 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:39 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:40 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:40 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:41 America/Fortaleza] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_53a26d1309bbc317d524647f2caa7b84, O_RDWR) failed: No such file or directory (2) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:00:41 America/Fortaleza] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 08:20:34 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 08:20:34 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 08:20:39 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 08:20:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 08:51:25 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 08:51:25 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/login.php on line 2
+[20-Nov-2025 09:45:49 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:45:49 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:45:49 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:45:49 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:46:17 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:46:17 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:2
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 2
+[20-Nov-2025 09:50:19 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 09:50:19 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 09:51:12 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 09:51:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 09:51:27 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 09:51:27 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/teste_sessao.php on line 6
+[20-Nov-2025 10:10:46 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/config/../core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 2
+[20-Nov-2025 10:10:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/config/../core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php:2
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/dashboard.php(3): require()
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 2
+[20-Nov-2025 10:13:32 America/Fortaleza] PHP Warning:  require(/home1/jeanro27/crm.jeanrochaexpert.com/config/../core/session.php): Failed to open stream: No such file or directory in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 2
+[20-Nov-2025 10:13:32 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jeanro27/crm.jeanrochaexpert.com/config/../core/session.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php:2
+Stack trace:
+#0 /home1/jeanro27/crm.jeanrochaexpert.com/dashboard.php(7): require()
+#1 {main}
+  thrown in /home1/jeanro27/crm.jeanrochaexpert.com/config/auth.php on line 2
+[20-Nov-2025 10:15:57 America/Fortaleza] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 16
+[20-Nov-2025 10:15:57 America/Fortaleza] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 17
+[20-Nov-2025 10:15:57 America/Fortaleza] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 18
+[20-Nov-2025 10:15:57 America/Fortaleza] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 19
+[20-Nov-2025 10:15:57 America/Fortaleza] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 22) in /home1/jeanro27/crm.jeanrochaexpert.com/crm/core/session.php on line 22
